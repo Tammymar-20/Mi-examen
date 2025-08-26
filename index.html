@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Olipop</title>
+    <link rel="stylesheet" href="./styles.css">
+    <script src="https://code.iconify.design/iconify-icon/3.0.0/iconify-icon.min.js"></script>
+    <style>
+    @import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+    </style>
+</head>
+<body>
+    <header class="menu">
+        <nav class="nav">
+        <div class="container1">
+          <a href="#" class="nav-link1">Tienda</a>   
+        </div>
+        <div class="container2">
+          <a href="#" class="nav-link2">Informacion</a>  
+        </div>
+        <div class="container3">
+         <a href="#" class="nav-link3">Suscribirse</a> 
+        </div>
+        </nav>
+         <h1>STARBUCKS</h1>
+         <div class="container4">
+         <a href="#" class="nav-link4">Buscar</a>   
+         </div>
+        <a class="icon">
+            <iconify-icon icon="cryptocurrency-color:stq" width="32" height="32"></iconify-icon>
+        </a>
+        <a class="icon">
+           <iconify-icon icon="icon-park:personal-collection" width="48" height="48"></iconify-icon> 
+        </a>
+        
+    </header>
+    <section id="seccion1">
+        <div class="cafe">
+            <img src="./imagenes/mocha.png" alt="cafe">
+        </div>
+        <div class="Vitaminas">
+        <iconify-icon icon="solar:add-circle-bold-duotone" width="40" height="40"></iconify-icon>
+         <span>Vitaminas</span>
+        </div>
+        <div class="buen-cafe">
+        <iconify-icon icon="el:ok-circle" width="35px" height="35px"></iconify-icon>
+        <span>100% cafe</span>
+        </div>
+        <div class="Energia">
+        <iconify-icon icon="solar:bolt-circle-broken" width="35" height="35"></iconify-icon>
+        <span>Energia</span>
+        </div>
+        <div class="video-contenedor">
+        <iframe width="400" height="225" src="https://www.youtube.com/embed/LLK7WGukjG4" frameborder="0" allowfullscreen></iframe>  
+        </div>
+        </section>
+        <section id="seccion2">
+        <div class="estrellas">
+            <span>★ ★ ★ ★ ★ (78)</span>
+        </div>
+        <div class="mocha">
+            <span>MOCHA</span>
+        </div>
+        <div class="sabor">
+            <span>Elige tu producto:</span>
+        </div>
+        <div class="mocha-circulo">
+            <img src="./imagenes/mocha.png" alt="mocha">
+        </div>
+        <div class="peach-lata">
+            <img src="./imagenes/peach-lata.png" alt="peach-lata">
+        </div>
+        <div class="nitro-lata">
+            <img src="./imagenes/nitro-lata.png" alt="nitro-lata">
+        </div>
+        <div class="espresso-lata">
+            <img src="./imagenes/espresso-lata.png" alt="espresso-lata">
+        </div>
+        <div class="energy-lata">
+            <img src="./imagenes/energy-lata.png" alt="energy-lata">
+        </div>
+        <div class="vainilla-botellamediana">
+            <img src="./imagenes/vainilla-botellamediana.png" alt="vainilla-botellamediana">
+        </div>
+        <div class="caramelo-botellamediana">
+            <img src="./imagenes/caramelo-botellamediana.png" alt="caramelo-botellamediana">
+        </div>
+        <div class="black-botellamediana">
+            <img src="./imagenes/black-botellamediana.png" alt="black-botellamediana">
+        </div>
+        <div class="iced-botella">
+            <img src="./imagenes/iced-botella.png" alt="iced-botella">
+        </div>
+        <div class="leche-crema">
+            <img src="./imagenes/leche-crema.png" alt="leche-crema">
+        </div>
+        <div class="cinnamon-crema">
+            <img src="./imagenes/cinnamon-crema.png" alt="cinnamon-crema">
+        </div>
+        <div class="calabaza-crema">
+            <img src="./imagenes/calabaza-crema.png" alt="calabaza-crema">
+        </div>
+        <div class="maple-molido">
+            <img src="./imagenes/maple-molido.png" alt="maple-molido">
+        </div>
+        <div class="colombia-molido">
+            <img src="./imagenes/colombia-molido.png" alt="colombia-molido">
+        </div>
+        <div class="caramelo-molido">
+            <img src="./imagenes/caramelo-molido.png" alt="caramelo-molido">
+        </div>
+        <div class="calabaza-molido">
+            <img src="./imagenes/calabaza-molido.png" alt="calabaza-molido">
+        </div>
+        <div class="verona-molido">
+            <img src="./imagenes/verona-molido.png" alt="verona-molido">
+        </div>
+        <div class="texto">
+            <span class="Elige">Elige formarto</span><span>Suscribete y guarda 15%</span>
+        </div>
+        <div class="Compra">
+            <button class="boton-circular"></button>
+           <script>
+            document.querySelector('.boton-circular').addEventListener('click', function() {
+             this.classList.toggle('activo');
+           });
+           </script>
+            <span class="unica">Compra unica</span><span>$35,99</span>
+        </div>
+        <div class="cuadrado">
+            <span><button class="boton-cuadrado"></button></span>
+            <span class="suscripcion">Suscribete&guarda</span><span>$30,59</span>
+            <select class="cuadrado-select">
+               <option value="">Entrega en 2 dias</option>
+               <option value="opcion1">Entrega en 5 dias</option>
+               <option value="opcion2">Entrega en 10 dias</option>
+               <option value= "opcion2">Entrega en 15 dias </option>
+            </select>
+            <p>✓ Sin compromiso, cancele en cualquier momento</p>
+            <p class="baja">✓ Envío gratuito en el territorio contiguo</p>
+        </div>                     
+        <div>
+         <button class="boton-final">Añadir al carrito</button>   
+        </div>
+        <div class="botones-finales">
+          <div class="control-cantidad">
+          <button class="menos">−</button>
+          <span class="cantidad">1</span>
+          <button class="mas">+</button>
+        </div>
+        </div>
+        </section>
+   <script>
+  document.querySelector('.boton-cuadrado').addEventListener('click', function() {
+    this.classList.toggle('activo');
+  });
+</script>
+</body>
+</html>
